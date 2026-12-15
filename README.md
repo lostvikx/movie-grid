@@ -4,6 +4,8 @@ Search [TMDB](https://www.themoviedb.org), fill a 3×3 poster grid, rearrange th
 posters by dragging, customise the background and spacing, and download the grid
 as a PNG.
 
+![Movie 3×3 Grid app screenshot](docs/app.png)
+
 The repository is a small two-part app:
 
 | Directory | What it is | Stack |
